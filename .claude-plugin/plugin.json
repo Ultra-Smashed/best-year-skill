@@ -1,0 +1,13 @@
+{
+  "name": "best-year",
+  "description": "Erzähl Claude deine Ziele und bekomm eine schöne App, die dich zur Rechenschaft zieht: Quartals-Meilensteine, tägliche Aufgaben, Claude-Coach, Wochen-Review mit Score und Geld-Einsatz bei einer Vertrauensperson.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Christopher Thanisch",
+    "url": "https://thanisch.co"
+  },
+  "homepage": "https://thanisch.co/wissen/guides/best-year-skill",
+  "repository": "https://github.com/Ultra-Smashed/best-year-skill",
+  "license": "MIT",
+  "keywords": ["ziele", "vorsaetze", "neujahrsvorsaetze", "accountability", "habit-tracker", "gewohnheiten", "2027", "deutsch", "claude-skills"]
+}

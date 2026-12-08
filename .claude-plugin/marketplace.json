@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "best-year",
+  "description": "Erzähl Claude deine Ziele und bekomm eine App, die dich zur Rechenschaft zieht.",
+  "owner": {
+    "name": "Christopher Thanisch",
+    "url": "https://thanisch.co"
+  },
+  "plugins": [
+    {
+      "name": "best-year",
+      "description": "Aus deinen Zielen baut Claude eine persönliche App: Meilensteine pro Quartal, tägliche Aufgaben, Claude-Coach, Wochen-Review und Geld-Einsatz.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
